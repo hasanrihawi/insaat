@@ -1,0 +1,51 @@
+﻿<UserControl x:Class="INSAAT.App.Views.Navigator"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
+             xmlns:views="clr-namespace:INSAAT.App.Views" 
+             xmlns:model="clr-namespace:INSAAT.App.Model"
+             xmlns:conv="clr-namespace:INSAAT.App.Converters"
+             mc:Ignorable="d" 
+             d:DesignHeight="600" d:DesignWidth="300">
+
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/INSAAT.App;component/Styles/ThemeDictionary.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/MahApps.Metro;component/Styles/Controls.AnimatedTabControl.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/INSAAT.App;component/Styles/DataGridResourceDictionary.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/INSAAT.App;component/Styles/DarkButtonStyle.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/INSAAT.App;component/Styles/ScrollViewerDict.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <!--<conv:ByteArrayToBitmapImage x:Key="ByteArrayToBitmapImage"/>-->
+        </ResourceDictionary>
+    </UserControl.Resources>
+
+    <Grid Grid.Column="0" Grid.Row="0" Background="{StaticResource BaseBrush}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="200"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <Image x:Name="Logo" Source="pack://application:,,,/INSAAT.App;component/SFL fatura.png" Margin="20" Height="100"/>
+            <Label Content="SFL MÜHENDİSLİK İNŞAAT" FontSize="18" Foreground="{StaticResource BaseFontBrush}" FontWeight="Bold" Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center"></Label>
+        </StackPanel>
+        <ScrollViewer Grid.Row="1" HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <Button x:Name="AddNewEmployee" Content="Yeni Çalışan Ekle" Style="{DynamicResource darkButton}"  Margin="0" IsEnabled="{Binding IsUndoEnabled}" Command="{Binding DataContext.NavigateCommand,RelativeSource={RelativeSource FindAncestor,AncestorType=Window}}" CommandParameter="{Binding RelativeSource={RelativeSource Self},Path=Name}"></Button>
+                <Button x:Name="Employees" Content="Tüm Çalışanlar" Style="{DynamicResource darkButton}"  Margin="0" IsEnabled="{Binding IsUndoEnabled}" Command="{Binding DataContext.NavigateCommand,RelativeSource={RelativeSource FindAncestor,AncestorType=Window}}" CommandParameter="{Binding RelativeSource={RelativeSource Self},Path=Name}"></Button>
+                <Button x:Name="AddContract" Content="Sözleşme Ekle" Style="{DynamicResource darkButton}" Margin="0" Command="{Binding DataContext.NavigateCommand,RelativeSource={RelativeSource FindAncestor,AncestorType=Window}}" CommandParameter="{Binding RelativeSource={RelativeSource Self},Path=Name}"></Button>
+                <Button x:Name="Contracts" Content="Tüm Sözleşmeler" Style="{DynamicResource darkButton}" Margin="0" Command="{Binding DataContext.NavigateCommand,RelativeSource={RelativeSource FindAncestor,AncestorType=Window}}" CommandParameter="{Binding RelativeSource={RelativeSource Self},Path=Name}"
+                            Visibility="{Binding IsEmpAdmin,Converter={StaticResource bool2VisibilityConverter}}"></Button>
+                <Button x:Name="AddNewDocument" Content="Belge Ekle" Style="{DynamicResource darkButton}" Margin="0" Command="{Binding DataContext.NavigateCommand,RelativeSource={RelativeSource FindAncestor,AncestorType=Window}}" CommandParameter="{Binding RelativeSource={RelativeSource Self},Path=Name}"
+                            Visibility="{Binding IsEmpAdmin,Converter={StaticResource bool2VisibilityConverter}}"></Button>
+                <Button x:Name="Documents" Content="Tüm Belgeler" Style="{DynamicResource darkButton}" Margin="0" Command="{Binding DataContext.NavigateCommand,RelativeSource={RelativeSource FindAncestor,AncestorType=Window}}" CommandParameter="{Binding RelativeSource={RelativeSource Self},Path=Name}"
+                            Visibility="{Binding IsEmpAdmin,Converter={StaticResource bool2VisibilityConverter}}"></Button>
+                <Border BorderBrush="#414141" Grid.ColumnSpan="2" BorderThickness="0,1,0,0"></Border>
+                <Border BorderBrush="#000000" Grid.ColumnSpan="2" BorderThickness="0,1,0,0"></Border>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

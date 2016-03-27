@@ -1,0 +1,33 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!--<Brush x:Key="BaseBackground">#231F20</Brush>
+    <Brush x:Key="HeaderBackground">#231F20</Brush>-->
+    
+    <!--<Brush x:Key="HeaderLightBackground">#5d5d5d</Brush>-->
+
+    <Color x:Key="BaseFontColor">#999999</Color>
+    <Brush x:Key="BaseFontBrush">#999999</Brush>
+    <Brush x:Key="BaseFontBrushDark">#231F20</Brush>
+
+
+    <Color x:Key="BaseColor">#231F20</Color>
+    <Color x:Key="BaseColorCopy">#231F20</Color>
+    <Brush x:Key="BaseBrush">#231F20</Brush>
+    <Brush x:Key="BaseBrushCopy">#231F20</Brush>
+
+    <Color x:Key="BaseColorLight">#312d2e</Color>
+    <Brush x:Key="BaseBrushLight">#312d2e</Brush>
+    
+    <Color x:Key="BaseColorDark">#272425</Color>
+    <Brush x:Key="BaseBrushDark">#272425</Brush>
+
+    <Color x:Key="SecondayColor">#6f2528</Color>
+    <Brush x:Key="SecondayBrush">#6f2528</Brush>
+    
+    <Brush x:Key="SecondayBrushLight">#8d3033</Brush>
+    <Brush x:Key="SecondayBrushDark">#561d20</Brush>
+
+    <!--<Brush x:Key="brush999999">#999999</Brush>-->
+
+
+</ResourceDictionary>

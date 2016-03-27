@@ -1,0 +1,11 @@
+﻿<Window x:Class="ReportingAPI.Designer.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow" Height="400" Width="525">
+    <StackPanel>
+        <Button Height="25" Content="Design SFL_Belirli_Sureli" Click="SFL_Belirli_Sureli_Click" Margin="5"/>
+        <Button Height="25" Content="Design SFL_Belirsiz_Sureli" Click="SFL_Belirsiz_Sureli_Click" Margin="5"/>
+        <Button Height="25" Content="Design SFL_Kismi_Sureli" Click="SFL_Kismi_Sureli_Click" Margin="5"/>
+
+    </StackPanel>
+</Window>

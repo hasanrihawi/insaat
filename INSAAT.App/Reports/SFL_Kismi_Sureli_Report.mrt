@@ -1,0 +1,864 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="1">
+      <Contract Ref="2" type="Stimulsoft.Report.Dictionary.StiBusinessObject" isKey="true">
+        <Alias>Contract</Alias>
+        <BusinessObjects isList="true" count="0" />
+        <Category />
+        <Columns isList="true" count="22">
+          <value>Id,System.Guid</value>
+          <value>ContractPreview,System.Byte[]</value>
+          <value>ContractData,System.Byte[]</value>
+          <value>AddedDateTime,System.DateTime</value>
+          <value>EmployeerTitle,System.String</value>
+          <value>EmployeerAddress,System.String</value>
+          <value>EmployeerSskNumber,System.String</value>
+          <value>PersonnelFullname,System.String</value>
+          <value>PersonnelSskNumber,System.String</value>
+          <value>PersonnelFatherName,System.String</value>
+          <value>PersonnelPlaceAndDateOfBirth,System.String</value>
+          <value>PersonnelAddress,System.String</value>
+          <value>PersonnelPhoneNumber,System.String</value>
+          <value>AgreementStartingDate,System.DateTime</value>
+          <value>AgreementEndDate,System.DateTime</value>
+          <value>AgreementDuration,System.String</value>
+          <value>AgreementFee,System.String</value>
+          <value>AgreementSubject,System.String</value>
+          <value>AgreementTrialPeriod,System.String</value>
+          <value>AgreementNameOfEmployer,System.String</value>
+          <value>AgreementStatementName,System.String</value>
+          <value>ContractName,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Guid>e92cc3d706ca4585b2b429709a43ff07</Guid>
+        <Name>Contract</Name>
+      </Contract>
+    </BusinessObjects>
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="0" />
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Variables isList="true" count="0" />
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="3">
+    <Page1 Ref="3" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="2">
+        <PageHeaderBand1 Ref="4" type="PageHeaderBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,0.2,8.1,2.3</ClientRectangle>
+          <Components isList="true" count="4">
+            <Image1 Ref="5" type="Image" isKey="true">
+              <AspectRatio>True</AspectRatio>
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0.1,8.1,1.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Guid>53a4c49522154711a5acb8e2c4a82ca6</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Image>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</Image>
+              <Margins>0,0,0,0</Margins>
+              <Name>Image1</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Stretch>True</Stretch>
+              <VertAlignment>Center</VertAlignment>
+            </Image1>
+            <Text1 Ref="6" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,1.4,8.1,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,14,Bold</Font>
+              <Guid>baaa2301fb674b4fba530f16c0ae15b0</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>SFL MÜHENDİSLİK İNŞAAT</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text1>
+            <Text2 Ref="7" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,1.6,8.1,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>e4b4fc3dab6b443ca1532abbdfa024cb</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text2</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>TAAHHÜT SANAYİ İÇ VE DIŞ TİCARET A.Ş.</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text2>
+            <Text3 Ref="8" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,1.9,8.1,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,16,Bold</Font>
+              <Guid>147d8ca3c3ec4945a44640618b61a0b3</Guid>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text3</Name>
+              <Page isRef="3" />
+              <Parent isRef="4" />
+              <Text>BELİRLİ SÜRELİ İŞ SÖZLEŞMESİ</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text3>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>PageHeaderBand1</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+        </PageHeaderBand1>
+        <DataBand1 Ref="9" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,2.9,8.1,7.8</ClientRectangle>
+          <Components isList="true" count="39">
+            <Text10 Ref="10" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,0.3,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <Guid>659f5956e929444987f3fd6904dc6ed2</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text10</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>İŞVERENİN</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text10>
+            <Text11 Ref="11" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,0.7,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>d2a045e282074c75b3a0c3831ccff370</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text11</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>ÜNVANI</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text11>
+            <Text12 Ref="12" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,1,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>e964e50cc61f41cd81f2e1117203e46b</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text12</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>VE ADRESİ</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text12>
+            <Text13 Ref="13" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,1.3,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>e8021a20c61b4722934b906d4f2da2b9</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text13</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>SSK İş yeri Sicil No:</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text13>
+            <Text14 Ref="14" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,1.8,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <Guid>a6c3d84e4d164c4dac476f2c12c5729a</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text14</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>PERSONELİN</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text14>
+            <Text15 Ref="15" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,2.2,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>40a525295fe54eed8e1fc8374c5d8e5e</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text15</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Adı ve Soyadı</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text15>
+            <Text16 Ref="16" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,2.5,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>d8e64c7f0d6d4647b84b0caf1fe3c82a</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text16</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>SSK Sicil No</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text16>
+            <Text17 Ref="17" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,3.1,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>fed919c089f9488c912993f09ca82600</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text17</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Doğum Yeri ve Yılı</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text17>
+            <Text18 Ref="18" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,3.4,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>5718ff2b83cd4448b7be5ade4d19a067</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text18</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>İkametgah Adresi</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text18>
+            <Text19 Ref="19" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,4.1,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>64076c62c3e34dceba58313163fca61b</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text19</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Ev ve Cep Telefon No:</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text19>
+            <Text4 Ref="20" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,4.5,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <Guid>42194909e89340668ec75145855a632d</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text4</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>SÖZLEŞMENİN</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text4>
+            <Text5 Ref="21" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,4.9,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>48339846e52b4f20b0bee228e42f37b7</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text5</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Başlangıç Tarihi</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text5>
+            <Text6 Ref="22" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,5.2,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>8cf63ed4c1274c178d1d33cd2f39104a</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text6</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Bitiş Tarihi</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text6>
+            <Text7 Ref="23" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,5.5,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>165ae597eb2546709f20d63bffa2dd19</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text7</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Sözleşmenin Süresi</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text7>
+            <Text8 Ref="24" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,5.8,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>615c065b6ee44d588fe8a8bfae779f25</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text8</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Ücret  ( Brüt)  (TL/AYLIK)</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text8>
+            <Text9 Ref="25" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,6.1,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>2838e434d83547e39dad01962aa370f3</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text9</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Yapılan Işin Konusu</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text9>
+            <Text20 Ref="26" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,6.4,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>95d80b1603594fa6a3ada9198957d012</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text20</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Deneme Süresi  (aydır / Yoktur)</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text20>
+            <Text21 Ref="27" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,6.7,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>544cd13c8492440a9cad934b121e6daa</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text21</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Sözleşmede adı gecen işveren deyimi</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text21>
+            <Text22 Ref="28" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,7,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>ea0fea6539b54a3baf11cfcdf0106fbd</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text22</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Personel deyimi ise bu sözleşmede ismi gecen </Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text22>
+            <Text23 Ref="29" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,0.7,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>c5f3144b3c5746909ddcbf9d497715e7</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text23</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.EmployeerTitle}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text23>
+            <Text24 Ref="30" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,1,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>dacfb3fac22e4f0ea6ea7b32aa0cf39f</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text24</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.EmployeerAddress}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text24>
+            <Text25 Ref="31" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,1.3,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>1490f4de504b46009c8fda97eda4fc86</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text25</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.EmployeerSskNumber}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text25>
+            <Text26 Ref="32" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,2.2,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>50b1be7bd898468faa2828d8aea5bf2b</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text26</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.PersonnelFullname}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text26>
+            <Text27 Ref="33" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,2.5,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>ed3d2fa6821e41e6a054910876c4e478</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text27</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.PersonnelSskNumber}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text27>
+            <Text28 Ref="34" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,3.1,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>0378871c498944f5bfdb2d6b70e1201f</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text28</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.PersonnelPlaceAndDateOfBirth}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text28>
+            <Text29 Ref="35" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,3.4,3.9,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>734eff06c56a47e68054c4dc48eb5df5</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text29</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.PersonnelAddress}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <Type>Expression</Type>
+            </Text29>
+            <Text30 Ref="36" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,4.1,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>e31a6956af09431b8978894e6bc0cb63</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text30</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.PersonnelPhoneNumber}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text30>
+            <Text31 Ref="37" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,4.9,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>5f071bf7ed274937b7f79d78901413fc</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text31</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Format("{0:MM/dd/yyyy}", Contract.AgreementStartingDate)}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text31>
+            <Text32 Ref="38" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,5.2,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>86a83aa42ee0407bba1edb310e893cf8</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text32</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Format("{0:MM/dd/yyyy}", Contract.AgreementEndDate)}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text32>
+            <Text33 Ref="39" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,5.5,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>3b100ef5341f494ca960639dae399134</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text33</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.AgreementDuration}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text33>
+            <Text34 Ref="40" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,5.8,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>7cbf7f4c3a614b7abca58fb4241d6d28</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text34</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.AgreementFee}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text34>
+            <Text35 Ref="41" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,6.1,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>89c117679ba04441b9d4b9c27e2df37f</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text35</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.AgreementSubject}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text35>
+            <Text36 Ref="42" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,6.4,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>e26f75b5b29a47869a9ddee830a88f23</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text36</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.AgreementTrialPeriod}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text36>
+            <Text37 Ref="43" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,6.7,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>abb426371cad4f888947c868701672cb</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text37</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.AgreementNameOfEmployer}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text37>
+            <Text38 Ref="44" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,7,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>f648f63183c1477c8d1eee2041f32891</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text38</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.AgreementStatementName}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text38>
+            <Text39 Ref="45" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>7.7,6.7,0.3,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>d43a21b05e7e4ed885b32947b66c58d1</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text39</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>ni,</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text39>
+            <Text40 Ref="46" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,7.2,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12</Font>
+              <Guid>ddeaf44288ca41c185cc4daab61a5017</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text40</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>yi ifade eder.</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text40>
+            <Text41 Ref="47" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.7,2.8,2.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>dc0fdd42deaa406abf14c3061fc35f72</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text41</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>Baba Adı</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text41>
+            <Text42 Ref="48" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.7,2.8,3.9,0.2</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Guid>8471ca4388ed452594b12b514524fffe</Guid>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text42</Name>
+              <Page isRef="3" />
+              <Parent isRef="9" />
+              <Text>{Contract.PersonnelFatherName}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text42>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <Filters isList="true" count="0" />
+          <Name>DataBand1</Name>
+          <Page isRef="3" />
+          <Parent isRef="3" />
+          <Sort isList="true" count="0" />
+        </DataBand1>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>3cd3b32b477b4b3896b86c052a43ab3a</Guid>
+      <Margins>0.2,0.2,0.2,0.2</Margins>
+      <Name>Page1</Name>
+      <PageHeight>11</PageHeight>
+      <PageWidth>8.5</PageWidth>
+      <PaperSize>Letter</PaperSize>
+      <Report isRef="0" />
+      <Watermark Ref="49" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+        <Font>Arial,100</Font>
+        <TextBrush>[50:0:0:0]</TextBrush>
+      </Watermark>
+    </Page1>
+    <Page2 Ref="50" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="1">
+        <RichText1 Ref="51" type="Stimulsoft.Report.Components.StiRichText" isKey="true">
+          <BackColor>Transparent</BackColor>
+          <ClientRectangle>0.7,0.5,6.6,9.5</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <DataColumn />
+          <Margins>0,0,0,0</Margins>
+          <Name>RichText1</Name>
+          <Page isRef="50" />
+          <Parent isRef="50" />
+          <Text>__LP___x005C_rtf1_x005C_ansi_x005C_ansicpg1252_x005C_deff0_x005C_deflang1033__LP___x005C_fonttbl__LP___x005C_f0_x005C_fnil_x005C_fcharset0_x0020_Arial_x003B___RP____LP___x005C_f1_x005C_fnil_x005C_fcharset238__LP___x005C__x002A__x005C_fname_x0020_Arial_x003B___RP__Arial_x0020_CE_x003B___RP____LP___x005C_f2_x005C_fnil_x005C_fcharset0_x0020_Times_x0020_New_x0020_Roman_x003B___RP____LP___x005C_f3_x005C_fnil_x005C_fcharset2_x0020_Symbol_x003B___RP____RP___x000D__x000A__x005C_viewkind4_x005C_uc1_x005C_pard_x005C_lang9_x005C_b_x005C_fs20_x0020_MADDE_x0020_1_x0020__x0029__x0020__x0020_PERSONEL_x005C_f1_x005C_u304_x003F_N_x0020_SORUMLULUKLARI:_x005C_par_x000D__x000A__x005C_f2_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x005C_b0_x005C_f0_x0020_Personel_x002C_tecr_x005C__x0027_fcbe_x0020_ve_x0020_mesleki_x0020_birikimine_x0020_uygun_x0020_olarak_x002C__x005C_f1_x005C__x0027_bairketin_x0020_verece_x005C_u287_x003F_i_x0020_b_x005C_f0_x005C__x0027_fct_x005C__x0027_fcn_x0020_i_x005C_f1_x005C__x0027_baleri_x0020_ve_x0020_g_x005C_f0_x005C__x0027_f6revleri_x0020_yapmay_x005C_f1_x005C_u305_x003F__x0020_kabul_x0020_ve_x0020_taahh_x005C_f0_x005C__x0027_fct_x0020_eder._x0020_Bu_x0020_hizmetleri_x0020_kar_x005C_f1_x005C__x0027_ba_x005C_u305_x003F_l_x005C_u305_x003F__x005C_u287_x003F__x005C_u305_x003F_nda_x0020_belirtilen_x0020_ayl_x005C_u305_x003F_k_x0020__x005C_f0_x005C__x0027_fccret_x0020_d_x005C_f1_x005C_u305_x003F__x005C__x0027_ba_x005C_u305_x003F_nda_x0020_herhangi_x0020_bir_x0020__x005C_f0_x005C__x0027_fccret_x0020_talep_x0020_edemez._x0020__x0020__x005C_par_x000D__x000A__x005C_pard_x005C_li705_x005C_qj_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personel_x002C_g_x005C__x0027_f6revin_x0020_ifas_x005C_f1_x005C_u305_x003F_nda_x0020_ve_x0020_i_x005C__x0027_bayeri_x0020_disiplininin_x0020_sa_x005C_u287_x003F_lanmas_x005C_u305_x003F_nda_x003B__x005C__x0027_bairketin_x0020_talimatlar_x005C_u305_x003F_na_x0020_ve_x0020_i_x005C__x0027_baveren_x0020_taraf_x005C_u305_x003F_ndan_x0020_belirlenen_x0020__x005C_f0_x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_bama_x0020_kurallar_x005C_u305_x003F_na_x002C_i_x005C__x0027_bayerinin_x0020_genel_x0020_politikas_x005C_u305_x003F_na_x0020_uyaca_x005C_u287_x003F__x005C_u305_x003F_n_x005C_u305_x003F__x0020_kabul_x0020_ve_x0020_taahh_x005C_f0_x005C__x0027_fct_x0020_eder._x0020_Personel_x0020_verilen_x0020_i_x005C_f1_x005C__x0027_bai_x0020__x005C_f0_x005C__x0027_f6zenle_x0020_yapmak_x002C_ahlak_x0020_ve_x0020_iyi_x0020_niyet_x0020_kurallar_x005C_f1_x005C_u305_x003F_na_x0020_uymak_x002C_i_x005C__x0027_ba_x005C_f0_x005C__x0027_e7i_x0020_sa_x005C_f1_x005C_u287_x003F_l_x005C_u305_x003F__x005C_u287_x003F__x005C_u305_x003F__x0020_ve_x0020_g_x005C_f0_x005C__x0027_fcvenli_x005C_f1_x005C_u287_x003F_i_x0020_tedbirlerine_x0020_riayet_x0020_etmekle_x0020_y_x005C_f0_x005C__x0027_fck_x005C__x0027_fcml_x005C__x0027_fcd_x005C__x0027_fcr._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personel_x002C_g_x005C__x0027_f6revi_x0020_nedeniyle_x0020_kendine_x0020_ve_x0020_ba_x005C_f1_x005C_u287_x003F_l_x005C_u305_x003F__x0020_bulundu_x005C_u287_x003F_u_x0020_birime_x0020_telsi_x0020_edilen_x0020_demirba_x005C__x0027_ba_x002C_her_x0020_t_x005C_f0_x005C__x0027_fcrl_x005C__x0027_fc_x0020_mefru_x005C_f1_x005C__x0027_baat_x002C_elektronik_x0020_te_x005C_f0_x005C__x0027_e7hizat_x0020_vb._x0020_E_x005C_f1_x005C__x0027_bayan_x005C_u305_x003F_n_x0020_muhafazas_x005C_u305_x003F_ndan_x002C_hasar_x0020_ve_x0020_ziyan_x0020_g_x005C_f0_x005C__x0027_f6rmesinden_x0020_sorumludur._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personel_x002C_g_x005C__x0027_f6revi_x0020_nedeniyle_x0020_sahip_x0020_olaca_x005C_f1_x005C_u287_x003F__x005C_u305_x003F__x0020_i_x005C__x0027_ba_x0020_verenin_x0020_ve_x0020_i_x005C__x0027_ba_x0020_yerinin_x0020_s_x005C_u305_x003F_rlar_x005C_u305_x003F_n_x005C_u305_x003F__x0020__x005C_f0_x005C__x0027_fc_x005C__x0027_e7_x005C__x0027_fcnc_x005C__x0027_fc_x0020__x005C_f1_x005C__x0027_baah_x005C_u305_x003F_s_x0020_ve_x0020_kurumlara_x0020_veremez._x005C_u304_x003F__x005C__x0027_ba_x005C_f0_x005C__x0027_e7inin_x0020_bu_x0020_h_x005C__x0027_fck_x005C__x0027_fcmlere_x0020_ayk_x005C_f1_x005C_u305_x003F_r_x005C_u305_x003F__x0020_hareket_x0020_etmesi_x0020_halinde_x0020_i_x005C__x0027_baverenin_x0020_tazminat_x0020_hakk_x005C_u305_x003F__x0020_sakl_x005C_u305_x003F_d_x005C_u305_x003F_r._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personel_x002C_gerekti_x005C_f1_x005C_u287_x003F_i_x0020_takdirde_x0020_i_x005C__x0027_bayeri_x0020_i_x005C_f0_x005C__x0027_e7inde_x0020_unvan_x005C_f1_x005C_u305_x003F__x0020_ve_x0020_niteli_x005C_u287_x003F_i_x0020_benzer_x0020_yahut_x0020_birbirine_x0020_yak_x005C_u305_x003F_n_x0020_ba_x005C__x0027_baka_x0020_i_x005C__x0027_balerde_x0020_veya_x0020_muvafakat_x0020_aranmaks_x005C_u305_x003F_z_x005C_u305_x003F_n_x0020_ge_x005C_f0_x005C__x0027_e7ici_x0020_veya_x0020_devaml_x005C_f1_x005C_u305_x003F__x0020_olarak_x0020_i_x005C__x0027_baveren_x0020_taraf_x005C_u305_x003F_ndan_x0020_g_x005C_f0_x005C__x0027_f6revlendirilebilir.Personel_x002C_g_x005C__x0027_f6r_x005C__x0027_fclen_x0020_i_x005C_f1_x005C__x0027_bain_x0020_niteli_x005C_u287_x003F_inde_x0020_benzerlik_x0020_olmas_x005C_u305_x003F__x0020__x005C__x0027_baart_x005C_u305_x003F_yla_x0020_i_x005C__x0027_ba_x005C_f0_x005C__x0027_e7ilerin_x0020_i_x005C_f1_x005C__x0027_baverene_x0020_ba_x005C_u287_x003F_l_x005C_u305_x003F__x0020_ve_x0020_B_x005C_f0_x005C__x0027_fcy_x005C__x0027_fck_x005C_f1_x005C__x0027_baehir_x0020_belediye_x0020_s_x005C_u305_x003F_n_x005C_u305_x003F_rlar_x005C_u305_x003F__x0020_i_x005C_f0_x005C__x0027_e7indeki_x0020_bir_x0020_ba_x005C_f1_x005C__x0027_baka_x0020_i_x005C__x0027_bayerine_x0020_nakledebilir._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personel_x002C_i_x005C_f1_x005C__x0027_baveren_x0020_taraf_x005C_u305_x003F_ndan_x0020_tespit_x0020_edilen_x0020_g_x005C_f0_x005C__x0027_fcnl_x005C__x0027_fck_x0020_ve_x0020_haftal_x005C_f1_x005C_u305_x003F_k_x0020_mesai_x0020__x005C_f0_x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_bama_x0020_saatleri_x0020_ile_x0020_ilgili_x0020_d_x005C_f0_x005C__x0027_fczenlemelere_x0020_uymak_x0020_zorundad_x005C_f1_x005C_u305_x003F_r.Personelin_x002C_i_x005C__x0027_baveren_x0020_taraf_x005C_u305_x003F_ndan_x0020_belirlenen_x0020_ve_x0020_i_x005C__x0027_bayerinde_x0020_ilen_x0020_edilen_x0020__x005C_f0_x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_bama_x0020_saatlerine_x0020_uymas_x005C_u305_x003F__x0020_ve_x0020_mesaiye_x0020_ge_x005C_f0_x005C__x0027_e7_x0020_kalmas_x005C_f1_x005C_u305_x003F__x0020_halinde_x0020__x005C_f0_x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_bamad_x005C_u305_x003F__x005C_u287_x003F__x005C_u305_x003F__x0020_saat_x0020__x005C_f0_x005C__x0027_fccreti_x0020_kesilir.Bir_x0020_ay_x0020_i_x005C__x0027_e7inde_x0020_iki_x0020_defa_x0020_ge_x005C__x0027_e7_x0020_gelen_x0020_personele_x0020_ihtar_x0020_verilir._x005C_f1_x005C_u304_x003F_htar_x0020_alm_x005C_u305_x003F__x005C__x0027_ba_x0020_personel_x0020_bir_x0020_daha_x0020_i_x005C__x0027_bae_x0020_ge_x005C_f0_x005C__x0027_e7_x0020_kal_x005C_f1_x005C_u305_x003F_rsa_x0020_o_x0020_g_x005C_f0_x005C__x0027_fcn_x0020_i_x005C_f1_x005C__x0027_baba_x005C__x0027_ba_x005C_u305_x003F__x0020_yapt_x005C_u305_x003F_r_x005C_u305_x003F_lmaz_x0020_ve_x0020_o_x0020_g_x005C_f0_x005C__x0027_fcnk_x005C__x0027_fc_x0020__x005C__x0027_fccreti_x0020_ile_x0020_hafta_x0020_tatili_x0020__x005C__x0027_fccreti_x0020_kesilir._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personel_x002C__x005C__x0027_fccretleri_x0020_k_x005C_f1_x005C_u305_x003F_smi_x0020__x005C_f0_x005C__x0027_fccretli_x0020__x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_baanlar_x0020_i_x005C_f0_x005C__x0027_e7in_x0020_belirlenmi_x005C_f1_x005C__x0027_ba_x0020_olan_x0020_br_x005C_f0_x005C__x0027_fct_x0020__x005C__x0027_fccrettir.Personel_x0020_y_x005C_f1_x005C_u305_x003F_l_x0020_i_x005C_f0_x005C__x0027_e7erisinde_x0020_farkl_x005C_f1_x005C_u305_x003F__x0020_gelir_x0020_vergisi_x0020_dilimlerine_x0020_tabi_x0020_olmas_x005C_u305_x003F__x002C_yasal_x0020_mevzuat_x005C_u305_x003F_n_x0020_devlet_x0020_taraf_x005C_u305_x003F_ndan_x0020_de_x005C_u287_x003F_i_x005C__x0027_batirilmesi_x0020_ve_x0020_benzeri_x0020_durumlarda_x0020_meydana_x0020_gelecek_x0020__x005C_f0_x005C__x0027_fccret_x0020_de_x005C_f1_x005C_u287_x003F_i_x005C__x0027_baikliklerini_x0020_kabul_x0020_eder._x0020__x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personel_x002C_ay_x0020_sonunda_x0020_tahakkuk_x0020_eden_x0020_ve_x0020_kendisine_x0020__x005C__x0027_fccret_x0020_bordrosu_x0020_ile_x0020_bildirilen_x0020__x005C__x0027_f6demelere_x0020_bir_x0020_hafta_x0020_i_x005C__x0027_e7erisinde_x0020_yaz_x005C_f1_x005C_u305_x003F_l_x005C_u305_x003F__x0020_olarak_x0020_itiraz_x0020_eder.Bir_x0020_hafta_x0020_i_x005C_f0_x005C__x0027_e7erisinde_x0020_itiraz_x0020_da_x0020_bulunmamas_x005C_f1_x005C_u305_x003F__x0020_halinde_x0020_bordroya_x0020_mutab_x005C_u305_x003F_k_x0020_kal_x005C_u305_x003F_nd_x005C_u305_x003F__x005C_u287_x003F__x005C_u305_x003F__x0020_kabul_x0020_edilir._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personel_x002C_istendi_x005C_f1_x005C_u287_x003F_inde_x0020_fazla_x0020__x005C_f0_x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_bama_x0020_yapmay_x005C_u305_x003F__x002C_4875_x0020_say_x005C_u305_x003F_l_x005C_u305_x003F__x0020__x005C_u304_x003F__x005C__x0027_ba_x0020_Kanununun_x0020_64.maddesi_x0020_h_x005C_f0_x005C__x0027_fckm_x005C__x0027_fcne_x0020_uygun_x0020_olarak_x0020_telafi_x0020__x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_bamay_x005C_u305_x003F__x0020_kabul_x0020_eder_x0020__x002C_bayram_x0020_ve_x0020_genel_x0020_tatil_x0020_g_x005C_f0_x005C__x0027_fcnlerinde_x0020__x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_bamay_x005C_u305_x003F__x0020_pe_x005C__x0027_bainen_x0020_kabul_x0020_eder._x005C_f0_x005C__x0027_c7al_x005C_f1_x005C_u305_x003F__x005C__x0027_ba_x005C_u305_x003F_lan_x0020_ulusal_x0020_ve_x0020_genel_x0020_tatillerde_x0020__x005C_f0_x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_ba_x005C_u305_x003F_lan_x0020_her_x0020_g_x005C_f0_x005C__x0027_fcn_x0020_i_x005C__x0027_e7in_x0020_bir_x0020_g_x005C__x0027_fcnl_x005C__x0027_fck_x0020__x005C__x0027_fccret_x0020__x005C__x0027_f6denir_x0020_.Fazla_x0020_mesai_x0020_yap_x005C_f1_x005C_u305_x003F_lmas_x005C_u305_x003F__x0020_halinde_x0020_her_x0020_bir_x0020_saat_x0020_kar_x005C__x0027_ba_x005C_u305_x003F_l_x005C_u305_x003F__x005C_u287_x003F__x005C_u305_x003F_nda_x0020_normal_x0020_saat_x0020__x005C_f0_x005C__x0027_fccretinin_x0020__x0025_50_x0020_fazlas_x005C_f1_x005C_u305_x003F__x0020__x005C_f0_x005C__x0027_f6denir_x0020_Hafta_x0020_i_x005C__x0027_e7inde_x0020_kendisine_x0020_hafta_x0020_tatili_x0020_verilen_x0020_personel_x0020_i_x005C__x0027_e7in_x0020_Pazar_x0020_g_x005C__x0027_fcn_x005C__x0027_fc_x0020__x005C_ldblquote_x0020__x0020__x005C_f1_x005C_u304_x003F__x005C__x0027_ba_x0020_G_x005C_f0_x005C__x0027_fcn_x005C__x0027_fc_x0020__x005C_ldblquote_x0020__x0020_niteli_x005C_f1_x005C_u287_x003F_indedir._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personel_x0020__x002C_istendi_x005C_f1_x005C_u287_x003F_inde_x0020_hizmet_x0020_i_x005C_f0_x005C__x0027_e7i_x0020_veya_x0020_g_x005C__x0027_f6revin_x0020_gerektirdi_x005C_f1_x005C_u287_x003F_i_x0020_e_x005C_u287_x003F_itimlere_x0020_kat_x005C_u305_x003F_lmak_x0020_zorundad_x005C_u305_x003F_r.Bu_x0020__x005C_f0_x005C__x0027_e7e_x005C_f1_x005C__x0027_bait_x0020_personelden_x0020_zorunlu_x0020_hizmet_x0020_talep_x0020_edilebilir._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personel_x002C_ikamet_x0020_adresinde_x0020_de_x005C_f1_x005C_u287_x003F_i_x005C__x0027_baiklik_x0020_olursa_x0020_bunu_x0020_yaz_x005C_u305_x003F_l_x005C_u305_x003F__x0020_olarak_x0020_bir_x0020_hafta_x0020_i_x005C_f0_x005C__x0027_e7inde_x0020_i_x005C_f1_x005C__x0027_baverene_x0020_bildirmek_x0020_zorundad_x005C_u305_x003F_r._x005C_u304_x003F__x005C__x0027_ba_x005C_f0_x005C__x0027_e7inin_x0020_yasal_x0020_tebli_x005C_f1_x005C_u287_x003F__x0020_adresi_x0020_i_x005C__x0027_ba_x0020_yerindeki_x0020_adresidir._x005C_par_x000D__x000A__x005C_pard_x005C_b_x005C_f0_x005C_par_x000D__x000A___RP___x000D__x000A_</Text>
+        </RichText1>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>eb529405f2c34d6bb395f6d0860209f0</Guid>
+      <Margins>0.2,0.2,0.2,0.2</Margins>
+      <Name>Page2</Name>
+      <PageHeight>11</PageHeight>
+      <PageWidth>8.5</PageWidth>
+      <PaperSize>Letter</PaperSize>
+      <Report isRef="0" />
+      <Watermark Ref="52" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+        <Font>Arial,100</Font>
+        <TextBrush>[50:0:0:0]</TextBrush>
+      </Watermark>
+    </Page2>
+    <Page4 Ref="53" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="3">
+        <RichText2 Ref="54" type="Stimulsoft.Report.Components.StiRichText" isKey="true">
+          <BackColor>Transparent</BackColor>
+          <ClientRectangle>0.7,0.5,6.6,8</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <DataColumn />
+          <Margins>0,0,0,0</Margins>
+          <Name>RichText2</Name>
+          <Page isRef="53" />
+          <Parent isRef="53" />
+          <Text>__LP___x005C_rtf1_x005C_ansi_x005C_ansicpg1252_x005C_deff0_x005C_deflang1033__LP___x005C_fonttbl__LP___x005C_f0_x005C_fnil_x005C_fcharset0_x0020_Arial_x003B___RP____LP___x005C_f1_x005C_fnil_x005C_fcharset238__LP___x005C__x002A__x005C_fname_x0020_Arial_x003B___RP__Arial_x0020_CE_x003B___RP____LP___x005C_f2_x005C_fnil_x005C_fcharset0_x0020_Times_x0020_New_x0020_Roman_x003B___RP____LP___x005C_f3_x005C_fnil_x005C_fcharset2_x0020_Symbol_x003B___RP____RP___x000D__x000A__x005C_viewkind4_x005C_uc1_x005C_pard_x005C_qj_x005C_lang9_x005C_b_x005C_fs20_x0020_MADDE_x0020_2_x0029__x0020__x0020__x005C_f1_x005C_u304_x003F__x005C__x0027_aaVEREN_x005C_u304_x003F_N_x0020_SORUMLULUKLARI:_x005C_par_x000D__x000A__x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x005C_b0_x005C_f1_x005C_u304_x003F__x005C__x0027_baveren_x0020_Personele_x0020__x005C_f0_x005C__x0027_fccretini_x0020__x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_bat_x005C_u305_x003F__x005C_u287_x003F__x005C_u305_x003F__x0020_her_x0020_ay_x005C_u305_x003F__x0020_takip_x0020_eden_x0020_ay_x005C_u305_x003F_n_x0020_ilk_x0020_haftas_x005C_u305_x003F__x0020_i_x005C_f0_x005C__x0027_e7erisinde_x0020__x005C__x0027_f6deyecektir._x005C_par_x000D__x000A__x005C_pard_x005C_li705_x005C_qj_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x005C_f1_x005C_u304_x003F__x005C__x0027_baveren_x002C_i_x005C__x0027_ba_x005C_f0_x005C__x0027_e7ilik_x0020_haklar_x005C_f1_x005C_u305_x003F_n_x005C_u305_x003F__x0020__x005C_f0_x005C__x0027_f6demek_x0020__x002C_ahlak_x0020_ve_x0020_iyi_x0020_niyet_x0020_kurallar_x005C_f1_x005C_u305_x003F_na_x0020_uymak_x0020__x002C_i_x005C__x0027_ba_x005C_f0_x005C__x0027_e7i_x0020_sa_x005C_f1_x005C_u287_x003F_l_x005C_u305_x003F__x005C_u287_x003F__x005C_u305_x003F__x0020_ve_x0020_i_x005C__x0027_ba_x0020_g_x005C_f0_x005C__x0027_fcvenli_x005C_f1_x005C_u287_x003F_i_x0020_tedbirlerini_x0020_almakla_x0020_y_x005C_f0_x005C__x0027_fck_x005C__x0027_fcml_x005C__x0027_fcd_x005C__x0027_fcr._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Personelin_x0020__x005C__x0027_fccretine_x0020_yap_x005C_f1_x005C_u305_x003F_lacak_x0020_zam_x0020_tamamen_x0020_i_x005C__x0027_ba_x0020_verenin_x0020_takdirindedir._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x005C_f1_x005C_u304_x003F__x005C__x0027_ba_x0020_veren_x0020_personele_x0020_evlilik_x0020_halinde_x0020_3_x0020_g_x005C_f0_x005C__x0027_fcn_x0020_ana-baba-karde_x005C_f1_x005C__x0027_ba-e_x005C__x0027_ba_x0020_ve_x0020__x005C_f0_x005C__x0027_e7ocuklar_x005C_f1_x005C_u305_x003F_n_x0020__x005C_f0_x005C__x0027_f6l_x005C__x0027_fcm_x005C__x0027_fc_x0020_halinde_x0020_3_x0020_g_x005C__x0027_fcn_x0020_e_x005C_f1_x005C__x0027_bainin_x0020_do_x005C_u287_x003F_um_x0020_yapmas_x005C_u305_x003F_nda_x0020_3_x0020_g_x005C_f0_x005C__x0027_fcn_x0020_izin_x0020_verir.Ancak_x0020_bu_x0020_izinlerin_x0020__x005C__x0027_fccretinin_x0020__x005C__x0027_f6denip_x0020__x005C__x0027_f6denmeyece_x005C_f1_x005C_u287_x003F_i_x0020_tamamen_x0020_i_x005C__x0027_baverenin_x0020_takdirindedir._x005C_u304_x003F__x005C__x0027_baveren_x002C_4857_x0020_say_x005C_u305_x003F_l_x005C_u305_x003F__x0020__x005C_u304_x003F__x005C__x0027_ba_x0020_Kanununda_x0020_belirtilen_x0020_k_x005C_u305_x003F_deme_x0020_g_x005C_f0_x005C__x0027_f6re_x0020_14-20_x0020_ve_x0020_26_x0020_g_x005C__x0027_fcn_x0020__x005C__x0027_fccretli_x0020_izin_x0020_vermek_x0020_zorundad_x005C_f1_x005C_u305_x003F_r._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x005C_f1_x005C_u304_x003F__x005C__x0027_ba_x005C_f0_x005C__x0027_e7inin_x0020_talep_x0020_etti_x005C_f1_x005C_u287_x003F_i_x0020__x005C_f0_x005C__x0027_fccretsiz_x0020_izinlerin_x0020_verilip_x0020_verilmemesi_x0020_tamamen_x0020_i_x005C_f1_x005C__x0027_baverenin_x0020_takdirindedir._x005C_f0_x005C__x0027_dccretsiz_x0020_izin_x0020_s_x005C__x0027_fcresince_x0020_i_x005C_f1_x005C__x0027_ba_x005C_f0_x005C__x0027_e7iye_x0020_herhangi_x0020_bir_x0020__x005C__x0027_fccret_x0020__x005C__x0027_f6denmez.Bir_x0020_haftaya_x0020_kadar_x0020_verilen_x0020__x005C__x0027_fccretsiz_x0020_izinlerde_x0020_hafta_x0020_tatili_x0020__x005C__x0027_fccreti_x0020_kesilmez_x0020_ve_x0020_i_x005C_f1_x005C__x0027_ba_x005C_f0_x005C__x0027_e7i_x0020__x005C__x0027_e7al_x005C_f1_x005C_u305_x003F__x005C__x0027_bamad_x005C_u305_x003F__x005C_u287_x003F__x005C_u305_x003F__x0020_halde_x0020_hafta_x0020_tatili_x0020__x005C_f0_x005C__x0027_fccretine_x0020_hak_x0020_kazan_x005C_f1_x005C_u305_x003F_r.Bir_x0020_haftay_x005C_u305_x003F__x0020_a_x005C__x0027_baan_x0020__x005C_f0_x005C__x0027_fccretsiz_x0020_izinlerde_x0020_hafta_x0020_tatili_x0020__x005C__x0027_fccreti_x0020_kesilir._x005C_par_x000D__x000A__x005C_pard_x005C_li720_x005C_par_x000D__x000A__x005C_pard_x005C_li705_x005C_qj_x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f2_x005C_par_x000D__x000A__x005C_b_x005C_f0_x0020_MADDE_x0020_3_x0029__x0020__x0020_S_x005C__x0027_d6ZLE_x005C_f1_x005C__x0027_aaME_x0020_S_x005C_f0_x005C__x0027_dcRES_x005C_f1_x005C_u304_x003F__x002C_FESH_x005C_u304_x003F__x0020_VE_x0020_TAZM_x005C_u304_x003F_NATLAR:_x005C_par_x000D__x000A__x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-720_x005C_li720_x005C_qj_x005C_tx720_x005C_b0_x0020_Taraflar_x002C_yukar_x005C_f1_x005C_u305_x003F_daki_x0020_maddelerde_x0020_yaz_x005C_u305_x003F_l_x005C_u305_x003F__x0020_sorumluluklar_x005C_u305_x003F_n_x005C_u305_x003F__x0020_yerine_x0020_getirmez_x0020_ise_x0020_kar_x005C__x0027_ba_x005C_u305_x003F__x0020_tarafa_x0020_s_x005C_f0_x005C__x0027_f6zle_x005C_f1_x005C__x0027_bameyi_x0020__x0020__x0020__x0020__x0020__x0020_herhangi_x0020_bir_x0020_tazminat_x0020__x005C_f0_x005C__x0027_f6demeden_x0020_feshetme_x0020_hakk_x005C_f1_x005C_u305_x003F__x0020_do_x005C_u287_x003F_du_x005C_u287_x003F_unu_x0020_kabul_x0020_ve_x0020_taahh_x005C_f0_x005C__x0027_fct_x0020_etmi_x005C_f1_x005C__x0027_balerdir._x005C_u304_x003F__x005C__x0027_bayeri_x0020_personelinin_x0020_disiplin_x0020_y_x005C_f0_x005C__x0027_f6netmeli_x005C_f1_x005C_u287_x003F_i_x0020_hizmet_x0020_akdinin_x0020_devam_x005C_u305_x003F__x0020_niteli_x005C_u287_x003F_indedir._x005C_par_x000D__x000A__x005C_pard_x005C_li720_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-720_x005C_li720_x005C_qj_x005C_tx720_x0020_S_x005C__x0027_f6zle_x005C_f1_x005C__x0027_bamenin_x0020_taraflar_x005C_u305_x003F_ndan_x0020_herhangi_x0020_birisi_x0020_s_x005C_f0_x005C__x0027_f6zle_x005C_f1_x005C__x0027_bameyi_x0020_feshetmek_x0020_isterse_x0020_4857_x0020_say_x005C_u305_x003F_l_x005C_u305_x003F__x0020__x005C_u304_x003F__x005C__x0027_aa_x0020_Kanunun_x0020_17.maddesindeki_x0020_ihbar_x0020__x005C_f0_x005C__x0027_f6nellerine_x0020_uygun_x0020_olarak_x002C_personelin_x0020_i_x005C_f1_x005C__x0027_bayerindeki_x0020_k_x005C_u305_x003F_demine_x0020_g_x005C_f0_x005C__x0027_f6re_x0020__x005C__x0027_f6nceden_x0020_kar_x005C_f1_x005C__x0027_ba_x005C_u305_x003F__x0020_tarafa_x0020_yaz_x005C_u305_x003F_l_x005C_u305_x003F__x0020_olarak_x0020_haber_x0020_vermek_x0020_zorundad_x005C_u305_x003F_r.Haber_x0020_verilmemesi_x0020_halinde_x0020_taraflar_x005C_u305_x003F_n_x0020_tazminat_x0020_isteme_x0020_hakk_x005C_u305_x003F__x0020_sakl_x005C_u305_x003F_d_x005C_u305_x003F_r._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-720_x005C_li720_x005C_qj_x005C_tx720_x005C_f1_x005C_u304_x003F__x005C__x0027_baveren_x0020_s_x005C_f0_x005C__x0027_f6zle_x005C_f1_x005C__x0027_bameyi_x003B_s_x005C_f0_x005C__x0027_f6zle_x005C_f1_x005C__x0027_bame_x0020_s_x005C_f0_x005C__x0027_fcresi_x0020_i_x005C__x0027_e7erisinde_x0020_veya_x0020_bitim_x0020_tarihinde_x0020_tek_x0020_tarafl_x005C_f1_x005C_u305_x003F__x0020_olarak_x0020_feshederse_x002C_personele_x0020__x005C_u304_x003F__x005C__x0027_ba_x0020_Kanunu_x0020_h_x005C_f0_x005C__x0027_fck_x005C__x0027_fcmlerine_x0020_uygun_x0020_olarak_x0020_tazminat_x0020__x005C__x0027_f6der._x005C_par_x000D__x000A__x005C_pard_x005C_li720_x005C_par_x000D__x000A__x005C_pard_x005C_li720_x005C_qj_x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_f2_x005C_par_x000D__x000A__x005C_b_x005C_f0_x0020_MADDE_x0020_4_x0029__x0020__x0020_SON_x0020_H_x005C__x0027_dcK_x005C__x0027_dcMLAR:_x005C_par_x000D__x000A__x005C_f2_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x005C_b0_x005C_f0_x0020_S_x005C__x0027_f6zle_x005C_f1_x005C__x0027_bamede_x0020_d_x005C_f0_x005C__x0027_fczenlenmemi_x005C_f1_x005C__x0027_ba_x0020_konularda_x0020_kanun_x0020_ve_x0020_mevzuat_x0020_h_x005C_f0_x005C__x0027_fck_x005C__x0027_fcmleri_x0020_sakl_x005C_f1_x005C_u305_x003F_d_x005C_u305_x003F_r._x005C_par_x000D__x000A__x005C_pard_x005C_li705_x005C_qj_x005C_f0_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x0020_Uygunsuzluklarda_x0020__x005C__x0027_e7_x005C__x0027_f6z_x005C__x0027_fcm_x0020_mercii_x005C__x0027_85_x005C__x0027_85_x005C__x0027_85_x005C__x0027_85_x005C__x0027_85_x005C__x0027_85._x0020_mahkeme_x0020_ve_x0020_icra_x0020_daireleridir._x005C_par_x000D__x000A__x005C_pard_x005C_qj_x005C_par_x000D__x000A__x005C_pard__LP___x005C_pntext_x005C_f3_x005C__x0027_B7_x005C_tab__RP____LP___x005C__x002A__x005C_pn_x005C_pnlvlblt_x005C_pnf3_x005C_pnindent360__LP___x005C_pntxtb_x005C__x0027_B7__RP____RP___x005C_fi-705_x005C_li705_x005C_qj_x005C_tx705_x005C_f1_x005C_u304_x003F__x005C__x0027_ba_x0020_bu_x0020_hizmet_x0020_akdi_x002C__x005C__x0027_85_x005C__x0027_85.._x002F__x005C__x0027_85_x005C__x0027_85_x005C__x0027_85._x002F__x005C__x0027_85_x005C__x0027_85.._x0020_tarihinde_x0020_tanzimle_x0020_okundu_x0020_ve_x0020_kabulle_x0020_imzaland_x005C_u305_x003F_._x005C_par_x000D__x000A__x005C_pard_x005C_li720_x005C_f0_x005C_par_x000D__x000A__x005C_pard_x005C_b_x005C_par_x000D__x000A___RP___x000D__x000A_</Text>
+        </RichText2>
+        <RichText3 Ref="55" type="Stimulsoft.Report.Components.StiRichText" isKey="true">
+          <BackColor>Transparent</BackColor>
+          <ClientRectangle>0.6,9.2,1.8,0.8</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <DataColumn />
+          <Margins>0,0,0,0</Margins>
+          <Name>RichText3</Name>
+          <Page isRef="53" />
+          <Parent isRef="53" />
+          <Text>__LP___x005C_rtf1_x005C_ansi_x005C_ansicpg1252_x005C_deff0_x005C_deflang1033__LP___x005C_fonttbl__LP___x005C_f0_x005C_fnil_x005C_fcharset238__LP___x005C__x002A__x005C_fname_x0020_Arial_x003B___RP__Arial_x0020_CE_x003B___RP____LP___x005C_f1_x005C_fnil_x005C_fcharset0_x0020_Times_x0020_New_x0020_Roman_x003B___RP____LP___x005C_f2_x005C_fnil_x005C_fcharset0_x0020_Arial_x003B___RP____LP___x005C_f3_x005C_fnil_x005C_fcharset0_x0020_Segoe_x0020_UI_x003B___RP____RP___x000D__x000A__x005C_viewkind4_x005C_uc1_x005C_pard_x005C_qj_x005C_lang9_x005C_b_x005C_f0_x005C_fs28_x005C_u304_x003F__x005C__x0027_baveren_x0020_veya_x0020_vekili_x005C_b0_x005C_par_x000D__x000A__x005C_f1_x005C_fs20_x005C_par_x000D__x000A__x005C_pard_x005C_f2_x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0028__x005C_f0_x005C_u304_x003F_mza_x0020_Ka_x005C__x0027_bae_x0029__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x0020__x005C_lang1033_x005C_f3_x005C_fs18_x005C_par_x000D__x000A___RP___x000D__x000A_</Text>
+        </RichText3>
+        <RichText4 Ref="56" type="Stimulsoft.Report.Components.StiRichText" isKey="true">
+          <BackColor>Transparent</BackColor>
+          <ClientRectangle>6.4,9.1,0.9,0.8</ClientRectangle>
+          <Conditions isList="true" count="0" />
+          <DataColumn />
+          <Guid>a65c507c9d1748fd9a2cc9455a5a49a3</Guid>
+          <Margins>0,0,0,0</Margins>
+          <Name>RichText4</Name>
+          <Page isRef="53" />
+          <Parent isRef="53" />
+          <Text>__LP___x005C_rtf1_x005C_ansi_x005C_ansicpg1252_x005C_deff0_x005C_deflang1033__LP___x005C_fonttbl__LP___x005C_f0_x005C_fnil_x005C_fcharset238__LP___x005C__x002A__x005C_fname_x0020_Arial_x003B___RP__Arial_x0020_CE_x003B___RP____LP___x005C_f1_x005C_fnil_x005C_fcharset0_x0020_Times_x0020_New_x0020_Roman_x003B___RP____LP___x005C_f2_x005C_fnil_x005C_fcharset0_x0020_Arial_x003B___RP____RP___x000D__x000A__x005C_viewkind4_x005C_uc1_x005C_pard_x005C_qj_x005C_lang9_x005C_b_x005C_f0_x005C_fs28_x0020_Personel_x005C_b0_x005C_par_x000D__x000A__x005C_f1_x005C_fs20_x005C_par_x000D__x000A__x005C_pard_x005C_f2_x0020__x0020__x0020__x0020__x005C_f0_x0020__x0020__x0020__x0028__x005C_u304_x003F_mza_x0029__x005C_f2_x005C_par_x000D__x000A__x005C_b_x005C_f0_x005C_fs28_x005C_par_x000D__x000A___RP___x000D__x000A_</Text>
+        </RichText4>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>e652eff81a3f4cb8b96a6c57d3f162dd</Guid>
+      <Margins>0.2,0.2,0.2,0.2</Margins>
+      <Name>Page4</Name>
+      <PageHeight>11</PageHeight>
+      <PageWidth>8.5</PageWidth>
+      <PaperSize>Letter</PaperSize>
+      <Report isRef="0" />
+      <Watermark Ref="57" type="Stimulsoft.Report.Components.StiWatermark" isKey="true">
+        <Font>Arial,100</Font>
+        <TextBrush>[50:0:0:0]</TextBrush>
+      </Watermark>
+    </Page4>
+  </Pages>
+  <PreviewSettings>268435455</PreviewSettings>
+  <PrinterSettings Ref="58" type="Stimulsoft.Report.Print.StiPrinterSettings" isKey="true" />
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>3/12/2016 10:03:04 AM</ReportChanged>
+  <ReportCreated>3/9/2016 7:54:46 PM</ReportCreated>
+  <ReportFile>SFL_Kismi_Sureli_Report.mrt</ReportFile>
+  <ReportGuid>86b3d9709caf42a69c72a8eef0666105</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Inches</ReportUnit>
+  <ReportVersion>2016.1.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

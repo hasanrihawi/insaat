@@ -1,0 +1,144 @@
+﻿<UserControl x:Class="INSAAT.App.Views.AddContract"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:conv="clr-namespace:INSAAT.App.Converters"
+             xmlns:Controls="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
+             xmlns:viewModel="clr-namespace:INSAAT.App.ViewModel"
+             xmlns:views="clr-namespace:INSAAT.App.Views"
+             mc:Ignorable="d" 
+             d:DesignHeight="1400" d:DesignWidth="1400">
+    <UserControl.DataContext>
+        <viewModel:AddContractViewModel/>
+    </UserControl.DataContext>
+    <UserControl.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/INSAAT.App;component/Styles/ThemeDictionary.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/MahApps.Metro;component/Styles/Controls.AnimatedTabControl.xaml" />
+
+                <ResourceDictionary Source="pack://application:,,,/INSAAT.App;component/Styles/DataGridResourceDictionary.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/INSAAT.App;component/Styles/DarkButtonStyle.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/INSAAT.App;component/Styles/ScrollViewerDict.xaml"/>
+
+            </ResourceDictionary.MergedDictionaries>
+            <conv:ByteArrayToBitmapImage x:Key="ByteArrayToBitmapImage"/>
+        </ResourceDictionary>
+    </UserControl.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="300"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <views:Navigator/>
+        <GroupBox Grid.Column="1" Header="Tüm Sözleşme" Background="{StaticResource BaseBrush}" BorderBrush="{StaticResource BaseBrush}">
+            <ScrollViewer ScrollViewer.VerticalScrollBarVisibility="Auto">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition Height="40"/>
+                    </Grid.RowDefinitions>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition />
+                            <ColumnDefinition Width="60"/>
+                            <ColumnDefinition/>
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                            <RowDefinition Height="40"/>
+                        </Grid.RowDefinitions>
+                        <Label Grid.Row="0" Grid.Column="0" Content="İŞVERENİN" FontWeight="Bold" VerticalAlignment="Center"></Label>
+
+                        <Label Grid.Row="1" Grid.Column="0" Content="ÜNVANI:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="2" Text="{Binding Contract.EmployeerTitle,UpdateSourceTrigger=PropertyChanged}"  Controls:TextBoxHelper.Watermark="ÜNVANI" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="3" Grid.Column="0" Content="VE ADRESİ:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="4" Text="{Binding Contract.EmployeerAddress,UpdateSourceTrigger=PropertyChanged}"  Controls:TextBoxHelper.Watermark="VE ADRESİ" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+
+                        <Label Grid.Row="5" Grid.Column="0" Content="SSK İş yeri Sicil No:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="6" Text="{Binding Contract.EmployeerSskNumber,UpdateSourceTrigger=PropertyChanged}"  Controls:TextBoxHelper.Watermark="SSK İş yeri Sicil No" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="7" Grid.Column="0" Content="PERSONELİN:" FontWeight="Bold" VerticalAlignment="Center"></Label>
+
+                        <Label Grid.Row="8" Grid.Column="0" Content="Adı ve Soyadı:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="9" Text="{Binding Contract.PersonnelFullname,UpdateSourceTrigger=PropertyChanged}"  Controls:TextBoxHelper.Watermark="Adı ve Soyadı" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="10" Grid.Column="0" Content="SSK Sicil No:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="11" Text="{Binding Contract.PersonnelSskNumber,UpdateSourceTrigger=PropertyChanged}"  Controls:TextBoxHelper.Watermark="SSK Sicil No" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="12" Grid.Column="0" Content="Baba Adı:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="13" Text="{Binding Contract.PersonnelFatherName,UpdateSourceTrigger=PropertyChanged}"  Controls:TextBoxHelper.Watermark="Baba Adı" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="14" Grid.Column="0" Content="Doğum Yeri ve Yılı:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="15" Text="{Binding Contract.PersonnelPlaceAndDateOfBirth,UpdateSourceTrigger=PropertyChanged}"  Controls:TextBoxHelper.Watermark="Doğum Yeri ve Yılı" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="16" Grid.Column="0" Content="İkametgah Adresi:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="17" Text="{Binding Contract.PersonnelAddress,UpdateSourceTrigger=PropertyChanged}"  Controls:TextBoxHelper.Watermark="İkametgah Adresi" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="18" Grid.Column="0" Content="Ev ve Cep Telefon No:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="19" Text="{Binding Contract.PersonnelPhoneNumber,UpdateSourceTrigger=PropertyChanged}"  Controls:TextBoxHelper.Watermark="Ev ve Cep Telefon No" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+
+
+                        <Label Grid.Row="0" Grid.Column="2" Content="SÖZLEŞMENİN" FontWeight="Bold" VerticalAlignment="Center"></Label>
+
+                        <Label Grid.Row="1" Grid.Column="2" Content="Başlangıç Tarihi:"  VerticalAlignment="Center"></Label>
+                        <DatePicker Grid.Row="2" Grid.Column="2" SelectedDate="{Binding Contract.AgreementStartingDate}" Controls:TextBoxHelper.Watermark="Başlangıç Tarihi" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></DatePicker>
+
+                        <Label Grid.Row="3" Grid.Column="2" Content="Bitiş Tarihi:"  VerticalAlignment="Center"></Label>
+                        <DatePicker Grid.Row="4" Grid.Column="2" SelectedDate="{Binding Contract.AgreementEndDate}" Controls:TextBoxHelper.Watermark="Bitiş Tarihi" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></DatePicker>
+
+                        <Label Grid.Row="5" Grid.Column="2" Content="Sözleşmenin Süresi:" VerticalAlignment="Center"></Label>
+                        <ComboBox Grid.Row="6" Grid.Column="2" SelectedIndex="0" ItemsSource="{Binding AgreementDurations}" SelectedItem="{Binding Contract.AgreementDuration}" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"/>
+
+                        <Label Grid.Row="7" Grid.Column="2" Content="Ücret (Brüt) TL / AYLIK:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="8" Grid.Column="2" Text="{Binding Contract.AgreementFee,UpdateSourceTrigger=PropertyChanged}" Controls:TextBoxHelper.Watermark="Ücret" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="9" Grid.Column="2" Content="Yapılan Işin Konusu:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="10" Grid.Column="2" Text="{Binding Contract.AgreementSubject,UpdateSourceTrigger=PropertyChanged}" Controls:TextBoxHelper.Watermark="Yapılan Işin Konusu" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="11" Grid.Column="2" Content="Deneme Süresi:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="12" Grid.Column="2" Text="{Binding Contract.AgreementTrialPeriod,UpdateSourceTrigger=PropertyChanged}" Controls:TextBoxHelper.Watermark="Deneme Süresi" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="13" Grid.Column="2" Content="Sözleşmede adı gecen işveren deyimi:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="14" Grid.Column="2" Text="{Binding Contract.AgreementNameOfEmployer,UpdateSourceTrigger=PropertyChanged}" Controls:TextBoxHelper.Watermark="Sözleşmede adı gecen işveren deyimi" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                        <Label Grid.Row="15" Grid.Column="2" Content="Personel deyimi ise bu sözleşmede ismi gecen:"  VerticalAlignment="Center"></Label>
+                        <TextBox Grid.Row="16" Grid.Column="2" Text="{Binding Contract.AgreementStatementName,UpdateSourceTrigger=PropertyChanged}" Controls:TextBoxHelper.Watermark="Personel deyimi ise bu sözleşmede ismi gecen" Controls:TextBoxHelper.ClearTextButton="True" Height="35" VerticalContentAlignment="Center" FontFamily="Segoe UI" FontSize="16"></TextBox>
+
+                    </Grid>
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right">
+                        <Button Width="140" Margin="10,0,0,0" Grid.Column="1" Height="35" Command="{Binding CancelCommand}" Content="İptal" VerticalAlignment="Center" Background="{StaticResource BaseBrush}" Foreground="White"></Button>
+                        <Button Width="140" Margin="10,0,10,0" Grid.Column="2" Height="35" Command="{Binding AddContractCommand}" Content="Kaydet" VerticalAlignment="Center" Background="{StaticResource BaseBrush}" Foreground="White"></Button>
+                    </StackPanel>
+
+                    <Controls:ProgressRing Grid.RowSpan="2" IsActive="{Binding IsBusy}" Visibility="{Binding IsBusy,Converter={StaticResource bool2VisibilityConverter}}"/>
+                </Grid>
+
+            </ScrollViewer>
+
+        </GroupBox>
+    </Grid>
+</UserControl>
